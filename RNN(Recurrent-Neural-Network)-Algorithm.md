@@ -1,0 +1,1 @@
+By using RNN, we are able to extract regular patterns and abstract information. RNN is applied a lot in the fields of media like music, video etc.
